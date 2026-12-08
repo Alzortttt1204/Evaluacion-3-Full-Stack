@@ -2,7 +2,7 @@
 
 Sitio web para una tienda de instrumentos y equipos musicales de Viña del Mar.
 
-**Evaluación 3 — Desarrollo FullStack II:** aplicación Full Stack completa: React + Spring Boot + MySQL,
+**Examen Transversal — Desarrollo FullStack II:** aplicación Full Stack completa: React + Spring Boot + MySQL,
 con CRUD guardado en la base de datos, Swagger y autenticación JWT con roles **ADMIN** y **USER**.
 
 Los dos proyectos están **separados** y se ejecutan por separado (backend en IntelliJ, frontend en VSCode):
@@ -167,7 +167,7 @@ Campos de contexto de una tienda de música agregados:
 - **Backend:** 21 pruebas con JUnit y DataFaker, incluidos los roles, el registro, la compra y las migraciones V5 y V6 (`mvnw.cmd test` en la carpeta `backend/`).
   No necesitan MySQL. El detalle está en [`backend/README.md`](backend/README.md#pruebas-junit--datafaker).
 
-## Entregables de la Evaluación 3
+## Entregables del Examen Transversal
 
 | Entregable | Dónde |
 | :--- | :--- |
@@ -175,3 +175,4 @@ Campos de contexto de una tienda de música agregados:
 | Proyecto backend Spring Boot | carpeta [`backend/`](backend/) (comprimir **sin** `target/`) |
 | Scripts para crear y poblar la base | migraciones Flyway en `backend/src/main/resources/db/migration/` y el script completo [`database/sonido_vivo.sql`](database/sonido_vivo.sql) |
 | Instrucciones de ejecución | este README (sección *Cómo ejecutar el proyecto*) |
+| ERS, Plan de Pruebas y Manual de Usuario | se entregan como documentos aparte (el Plan de Pruebas, en la plantilla Excel y en Word) |

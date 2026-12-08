@@ -3,7 +3,7 @@
 **Integrantes:** Bastian Alarcón e Ignacio Hidalgo
 <br />
 
-**Asignatura:** Desarrollo FullStack II — Evaluación 3
+**Asignatura:** Desarrollo FullStack II — Examen Transversal
 <br />
 
 **Herramientas:** Vitest 5 + React Testing Library + jsdom
@@ -124,5 +124,5 @@ npx vitest run      # una sola ejecución (la que se usó para este plan)
 con el sitio original de la primera entrega.
 
 Las 21 pruebas del backend (JUnit + DataFaker) están descritas en [`backend/README.md`](../backend/README.md#pruebas-junit--datafaker).
-El plan de pruebas completo de la Evaluación 3 (frontend, backend, pruebas funcionales y trazabilidad con la ERS)
-se entrega como documento aparte: `Plan-de-Pruebas-SonidoVivo.docx`.
+El plan de pruebas completo del Examen Transversal (frontend, backend, pruebas funcionales y trazabilidad con la ERS)
+se entrega aparte, en la plantilla Excel (`Plan-de-Pruebas-SonidoVivo.xlsx`) y en Word (`Plan-de-Pruebas-SonidoVivo.docx`).
