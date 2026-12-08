@@ -3,13 +3,13 @@
 **Integrantes:** Bastian Alarcón e Ignacio Hidalgo
 <br />
 
-**Asignatura:** Desarrollo FullStack II — Evaluación Parcial 2
+**Asignatura:** Desarrollo FullStack II — Evaluación 3
 <br />
 
 **Herramientas:** Vitest 5 + React Testing Library + jsdom
 <br />
 
-**Fecha:** 16-10-2026
+**Fecha:** 07-12-2026 (primera versión: 16-10-2026)
 
 ---
 
@@ -119,6 +119,10 @@ npx vitest run      # una sola ejecución (la que se usó para este plan)
       Tests  45 passed (45)
 ```
 
-Las 45 pruebas pasan. Además del plan automatizado, se revisó manualmente en el navegador
+Última ejecución: 07-12-2026. Las 45 pruebas pasan. Además del plan automatizado, se revisó manualmente en el navegador
 (Chrome) la versión de escritorio (1280 px) y celular (375 px) de las páginas, comparándolas
 con el sitio original de la primera entrega.
+
+Las 21 pruebas del backend (JUnit + DataFaker) están descritas en [`backend/README.md`](../backend/README.md#pruebas-junit--datafaker).
+El plan de pruebas completo de la Evaluación 3 (frontend, backend, pruebas funcionales y trazabilidad con la ERS)
+se entrega como documento aparte: `Plan-de-Pruebas-SonidoVivo.docx`.
